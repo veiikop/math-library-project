@@ -1,0 +1,6 @@
+C:\Users\user\source\repos\mdk-01-02\MathLibrary\MathLibrary\bin\Debug\MathLibrary.dll
+C:\Users\user\source\repos\mdk-01-02\MathLibrary\MathLibrary\bin\Debug\MathLibrary.pdb
+C:\Users\user\source\repos\mdk-01-02\MathLibrary\MathLibrary\obj\Debug\MathLibrary.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\mdk-01-02\MathLibrary\MathLibrary\obj\Debug\MathLibrary.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\mdk-01-02\MathLibrary\MathLibrary\obj\Debug\MathLibrary.dll
+C:\Users\user\source\repos\mdk-01-02\MathLibrary\MathLibrary\obj\Debug\MathLibrary.pdb
