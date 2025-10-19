@@ -77,35 +77,30 @@ namespace MathLibrary
         }
 
         /// <summary>
-        /// Возведение числа в целую степень
+        /// Возведение числа в целую степень (оптимизированная версия)
         /// </summary>
-        /// <param name="a">Основание</param>
-        /// <param name="b">Показатель степени (целое число)</param>
-        /// <returns>Результат возведения a в степень b</returns>
-        /// <remarks>
-        /// Поддерживает отрицательные степени. Для дробных степеней используйте Math.Pow
-        /// </remarks>
-        /// <example>
-        /// <code>
-        /// double result1 = Calculator.Power(2, 3);  // returns 8
-        /// double result2 = Calculator.Power(2, -3); // returns 0.125
-        /// </code>
-        /// </example>
         public static double Power(double a, double b)
         {
-            // Обработка особых случаев
             if (b == 0) return 1;
             if (b == 1) return a;
             if (a == 0 && b > 0) return 0;
-            if (a == 0 && b < 0) throw new ArgumentException("Ноль не может быть возведен в отрицательную степень");
+            if (a == 0 && b < 0)
+                throw new ArgumentException("Ноль не может быть возведен в отрицательную степень");
 
             bool negative = b < 0;
             int intB = (int)(negative ? -b : b);
 
+            // Оптимизация: быстрое возведение в степень
             double result = 1;
-            for (int i = 0; i < intB; i++)
+            double baseNum = a;
+
+            while (intB > 0)
             {
-                result *= a;
+                if (intB % 2 == 1)
+                    result *= baseNum;
+
+                baseNum *= baseNum;
+                intB /= 2;
             }
 
             return negative ? 1 / result : result;
