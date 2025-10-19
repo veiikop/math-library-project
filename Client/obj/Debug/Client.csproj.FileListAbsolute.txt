@@ -8,3 +8,13 @@ C:\Users\user\source\repos\mdk-01-02\MathLibrary\Client\obj\Debug\Client.csproj.
 C:\Users\user\source\repos\mdk-01-02\MathLibrary\Client\obj\Debug\Client.csproj.Up2Date
 C:\Users\user\source\repos\mdk-01-02\MathLibrary\Client\obj\Debug\Client.exe
 C:\Users\user\source\repos\mdk-01-02\MathLibrary\Client\obj\Debug\Client.pdb
+C:\Users\user\Desktop\MathLibraryProject\Client\bin\Debug\Client.exe.config
+C:\Users\user\Desktop\MathLibraryProject\Client\bin\Debug\Client.exe
+C:\Users\user\Desktop\MathLibraryProject\Client\bin\Debug\Client.pdb
+C:\Users\user\Desktop\MathLibraryProject\Client\bin\Debug\MathLibrary.dll
+C:\Users\user\Desktop\MathLibraryProject\Client\bin\Debug\MathLibrary.pdb
+C:\Users\user\Desktop\MathLibraryProject\Client\obj\Debug\Client.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\MathLibraryProject\Client\obj\Debug\Client.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\MathLibraryProject\Client\obj\Debug\Client.csproj.Up2Date
+C:\Users\user\Desktop\MathLibraryProject\Client\obj\Debug\Client.exe
+C:\Users\user\Desktop\MathLibraryProject\Client\obj\Debug\Client.pdb
