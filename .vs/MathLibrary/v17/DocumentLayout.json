@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\MathLibraryProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{196BD49C-42EB-47CD-BFF7-A29E6C8EA137}|MathLibrary\\MathLibrary.csproj|C:\\Users\\user\\Desktop\\MathLibraryProject\\mathlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{196BD49C-42EB-47CD-BFF7-A29E6C8EA137}|MathLibrary\\MathLibrary.csproj|c:\\users\\user\\desktop\\mathlibraryproject\\mathlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{196BD49C-42EB-47CD-BFF7-A29E6C8EA137}|MathLibrary\\MathLibrary.csproj|solutionrelative:mathlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9614DE7A-029C-41C4-912C-105D7261B5BF}|Client\\Client.csproj|c:\\users\\user\\desktop\\mathlibraryproject\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9614DE7A-029C-41C4-912C-105D7261B5BF}|Client\\Client.csproj|C:\\Users\\user\\Desktop\\MathLibraryProject\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9614DE7A-029C-41C4-912C-105D7261B5BF}|Client\\Client.csproj|solutionrelative:client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -38,8 +38,7 @@
               "RelativeToolTip": "Client\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T10:55:07.809Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T10:55:07.809Z"
             },
             {
               "$type": "Document",
@@ -49,7 +48,7 @@
               "RelativeDocumentMoniker": "MathLibrary\\Class1.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\MathLibraryProject\\MathLibrary\\Class1.cs",
               "RelativeToolTip": "MathLibrary\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAABkBAAAAAAAAAAAuwDoBAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-11T10:42:53.705Z",
               "EditorCaption": ""

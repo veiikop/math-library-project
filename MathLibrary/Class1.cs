@@ -277,5 +277,55 @@ namespace MathLibrary
 
             return Math.Abs(a * b) / GCD(a, b);
         }
+
+        /// <summary>
+        /// Вычисление площади круга
+        /// </summary>
+        /// <param name="radius">Радиус круга</param>
+        /// <returns>Площадь круга</returns>
+        /// <exception cref="ArgumentException">Выбрасывается когда радиус отрицательный</exception>
+        public static double CircleArea(double radius)
+        {
+            if (radius < 0)
+                throw new ArgumentException("Радиус не может быть отрицательным", nameof(radius));
+
+            return Math.PI * radius * radius;
+        }
+
+        /// <summary>
+        /// Конвертация температуры из Цельсия в Фаренгейт
+        /// </summary>
+        /// <param name="celsius">Температура в Цельсиях</param>
+        /// <returns>Температура в Фаренгейтах</returns>
+        public static double CelsiusToFahrenheit(double celsius)
+        {
+            return (celsius * 9 / 5) + 32;
+        }
+
+        /// <summary>
+        /// Конвертация температуры из Фаренгейта в Цельсий
+        /// </summary>
+        /// <param name="fahrenheit">Температура в Фаренгейтах</param>
+        /// <returns>Температура в Цельсиях</returns>
+        public static double FahrenheitToCelsius(double fahrenheit)
+        {
+            return (fahrenheit - 32) * 5 / 9;
+        }
+
+        /// <summary>
+        /// Вычисление гипотенузы прямоугольного треугольника
+        /// </summary>
+        /// <param name="a">Первый катет</param>
+        /// <param name="b">Второй катет</param>
+        /// <returns>Длина гипотенузы</returns>
+        /// <exception cref="ArgumentException">Выбрасывается когда катеты отрицательные</exception>
+        public static double Hypotenuse(double a, double b)
+        {
+            if (a < 0 || b < 0)
+                throw new ArgumentException("Длины катетов не могут быть отрицательными");
+
+            return Math.Sqrt(a * a + b * b);
+        }
+
     }
 }
